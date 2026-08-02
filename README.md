@@ -93,14 +93,14 @@ Both are invoked as external processes via `system()` calls, using temporary `.t
 
 - A C++17-compatible compiler (g++ / clang++)
 - CMake ≥ 3.15
-- Tested on WSL (Ubuntu) — should also work on native Linux; Windows/MSVC not tested.
+- Tested on WSL (Ubuntu) — should also work on native Linux.
 
 ---
 
 ## Building the Project
 
 ```bash
-git clone https://github.com/<your-username>/SOP-HEA.git
+git clone https://github.com/Neda-Zare/SOP-HEA.git
 cd SOP-HEA
 mkdir build && cd build
 cmake ..
@@ -201,9 +201,8 @@ This is a work-in-progress re-implementation. Known issues / open items:
 
 - [ ] External solver paths (LKH, GLKH) are hard-coded and should be made configurable.
 - [ ] Instance path and algorithm parameters should be exposed via CLI arguments or a config file, instead of being edited directly in `main.cpp`.
-- [ ] No automated test suite comparing results against the reference paper's published best-known solutions (Tables 2–5 in the paper).
 - [ ] The `EDGE_WEIGHT_TYPE` parsing currently assumes `CEIL_2D` for all instances; other TSPLIB weight types (`EUC_2D`, `ATT`, etc.) are not yet auto-detected.
-- [ ] Verbose debug logging (`std::cout` per iteration) should be gated behind a `--verbose` flag for large-scale experiments.
+
 
 Contributions and bug reports are welcome via Issues / Pull Requests.
 
@@ -227,4 +226,4 @@ If you use this code, please cite the original paper this implementation is base
 
 ## License
 
-Specify a license for your repository (e.g. MIT) — see [choosealicense.com](https://choosealicense.com/) if you're unsure which one fits your needs.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
